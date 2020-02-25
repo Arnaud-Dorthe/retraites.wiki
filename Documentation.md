@@ -1,4 +1,15 @@
 
+[données de projection du COR](https://www.cor-retraites.fr/simulateur/fileProjection.json)
+
+[documentation technique fournie par le COR](https://www.cor-retraites.fr/simulateur/img/pdf/Documentation_technique_vf.pdf)
+
+[SimulateurRetraites.py](./blob/master/retraites/SimulateurRetraites.py)
+
+[demo.py](https://github.com/brunoscherrer/retraites/blob/master/demo.py)
+
+[fig](https://github.com/brunoscherrer/retraites/blob/master/fig)
+
+
 .. _`doc`: https://github.com/brunoscherrer/retraites/blob/master/doc
 .. _`index`: https://github.com/brunoscherrer/retraites/blob/master/index.ipynb
 .. _`simulationCOR`: https://github.com/brunoscherrer/retraites/blob/master/doc/simulation-COR-juin-2019.ipynb
